@@ -13,6 +13,7 @@
 *.pt
 *.pth
 browse/
+review.html
 
 # Any photos or exports that end up in the folder
 *.heic
