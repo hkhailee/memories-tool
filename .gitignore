@@ -1,0 +1,38 @@
+# PERSONAL DATA: never commit. These come from your own photo library.
+# memories.db holds dates, GPS coordinates, place names and the names of
+# people tagged in ~10,800 photos. features.npz holds image embeddings of
+# them. browse/ is thousands of links into your Photos library.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.npz
+*.npy
+*.pt
+*.pth
+browse/
+
+# Any photos or exports that end up in the folder
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.JPG
+*.png
+*.mov
+*.MOV
+*.mp4
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
